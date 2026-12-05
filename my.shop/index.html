@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCENT TECH — Sensory precision made memorable</title>
+  <meta name="description" content="Carefully selected perfumes that create a lasting impression">
+  <link rel="preconnect" href="https://
+fonts.googleapis.com
+">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;60
+0;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo"> 
+       <img src="Images/logo.jpg" alt="Scent Tech Logo"  class="logo-icon">
+    <div class="logo-text">
+       <strong>SCENT TECH</strong>
+    </div>
+      </a>
+      <button class="nav-toggle"  aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#categories">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Signature Fragrances</p>
+          <h1>Sensory Precision Made Memorable</h1>
+          <p class="lead">Discover captivating, affordable fragrances for men, women, and everyone in between.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Explore Collection</a>
+            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+
+          <img src="Images/pista&go.jpg" alt="" class="hero.bottle-1"
+          oneror="this.style.display=none">
+         
+        </div>
+      </div>
+    </section>
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>100% Authentic </strong><span>Original sealed bottles.</span>
+</div>
+        <div><strong>Long-lasting Extrait</strong><span>High concentration formulas</span>
+</div>
+        <div><strong>Fast Delivery</strong><span>Carefully packaged &amp dispatched</span></div>
+      </div>
+    </section>
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all fragrances →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+    <!---Shop by Gender--->
+    <section class="section section-alt" id="gender">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by Gender</h2>
+        </div>
+        <div class="category-grid" id="gender-grid"></div>
+</div>
+</section>
+<!---Shop by Scent Family-->
+<section class="section" id="categories">
+    <div class="container">
+        <div class="section-head">
+            <h2>Shop by Scent Family</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+    </div>
+</section>
+
+<section class="section section-alt" id="about">
+<div class="container about">
+<h2>About Us</h2>
+<p>SCENT TECH is an enterprise dedicated to perfecting the art of curating indelible, alluring fragrances designed to suit every  mood, style and occasion.</p>
+</div>
+</section>
+
+<section class=" section " id="contact">
+<div class="container about">
+<div class="section-head">
+      <div>
+        <h2>Contact Us</h2>
+      </div>
+      <p>Questions about a scent, orders, or delivery? Message us.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <strong>Location:</strong>
+          <span>Accra, Ghana</span>
+        </div>
+        <div class="contact-item">
+          <strong>Phone / WhatsApp:</strong>
+          <span>+233 53 377 0247</span>
+        </div>
+        <div class="contact-item">
+          <strong>Email: </strong>
+          <span>hello@scenttech.com</span>
+        </div>
+        <div class="contact-item"></div>
+        <strong>Hours:</strong>
+        <span>Mon – Sat: 9:00 AM – 6:00 PM</span>
+      </div>
+  </div>
+</section>
+
+
+</main>
+<footer class="site-footer">
+<div class="container">
+<p>&copy; <span id="year"></span> SCENT TECH. All rights reserved.</p>
+</div>
+</footer>
+
+ <div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+<div class="cart-head">
+<h2>Your Scent Bag</h2>
+<button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total</span><strong id="cart-total">GHc0.00</strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

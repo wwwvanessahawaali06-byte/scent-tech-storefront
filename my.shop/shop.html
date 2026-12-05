@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device
+width, initial-scale=1.0">
+<title>Fragrances — SCENT TECH</title>
+<meta name="description" content="Browse the 
+full Scent Tech fragrance collection.">
+<link rel="preconnect" href="https://
+fonts.googleapis.com
+">
+<link rel="preconnect" href="https://
+fonts.gstatic.com
+" crossorigin>
+<link href="https://fonts.googleapis.com/css2?
+family=Cormorant+Garamond:wght@500;600;70
+0&family=Plus+Jakarta+Sans:wght@400;500;60
+0;700&display=swap
+" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container nav">
+<a href="index.html" class="logo">
+<img src="Images/logo.jpg" alt="Scent Tech Logo"  class="logo-icon">
+<div class="logo-text">
+<strong>SCENT TECH</strong>
+</div>
+</a>
+<button class="nav-toggle" aria-label="Toggle menu">☰</button>
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="shop.html" ariacurrent="page">Fragrances</a>
+<a href="index.html#categories">Collections</a>
+<a href="index.html#about">About</a>
+<a href="index.html#contact">Contact us</a>
+</nav>
+<button class="cart-btn" data-cart-open aria
+label="Open cart">
+Cart <span class="badge" data-cart-count>0</span>
+</button>
+</div>
+</header>
+<main>
+<section class="page-head">
+<div class="container">
+<p class="eyebrow">Full Catalog</p>
+<h1>The Fragrance Collection</h1>
+<p class="lead">Filter by gender and scent family, or search by note  and find your 
+signature bottle.</p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="toolbar">
+<div class="filter-groups">
+<div class="filter-row">
+<span class="filter-label">Gender:</span>
+<div class="chips" id="gender-filters"></div>
+</div>
+<div class="filter-row">
+<span class="filter-label">Scent:</span>
+<div class="chips" id="filters"></div>
+</div>
+</div>
+<div class="toolbar-right">
+<input type="search" id="search" 
+placeholder="Search perfumes or notes..." aria
+label="Search products">
+<select id="sort" aria-label="Sort products">
+<option value="featured">Featured</option>
+<option value="price-asc">Price: low to high</option>
+<option value="price-desc">Price: high to low</option>
+<option value="name">Name A–Z</option>
+</select>
+</div>
+</div>
+<p class="result-count" id="result-count"></p>
+<div class="grid" id="product-grid"></div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year"></span> SCENT TECH . All rights reserved.</p>
+</div>
+</footer>
+<!-- Cart Drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping 
+cart">
+<div class="cart-head">
+<h2>Your Scent Bag</h2>
+<button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total</span><strong id="cart-total">GHc0.00</strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>
